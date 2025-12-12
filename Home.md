@@ -1,1 +1,0 @@
-Welcome to the AETHERMIND-ILLNESS-AND-MEDICINE- wiki!
